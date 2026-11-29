@@ -1,7 +1,7 @@
 
 # RF Microwave Network Analyzer
 
-## Project Overview
+## Description
 RF Microwave Network Analyzer is a Python-based
 project designed to analyze two-port microwave
 networks using S-parameters (S11 and S21).
@@ -24,7 +24,7 @@ and transmission gain from frequency measurements.
 - Mathematical computations
 - Unittest
 
-## Project Structure
+## Repository Structure
 ```text
 RF-Microwave-Network-Analyzer/
 │
